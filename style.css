@@ -1,0 +1,22 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#gameCanvas {
+  display: block;
+  /* レスポンシブ: 画面に収まるよう最大幅・高さを制限 */
+  max-width: 100vw;
+  max-height: 100vh;
+  /* Canvas の論理サイズは JS 側で固定、表示サイズだけ CSS で縮小 */
+  width: min(480px, 100vw, calc(100vh * 0.75));
+  height: auto;
+  image-rendering: pixelated;
+  border: 1px solid #222;
+}
